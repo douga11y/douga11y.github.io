@@ -1,0 +1,578 @@
+0:00
+[Doug] Hello, everyone, and welcome to "Can Everybody See My Screen?" My name is Doug Abrams and I'm an accessibility engineer with TPGi. 
+0:10
+A quick disclosure to start out, today we're going to be discussing how to present information on a digital platform in a more inclusive manner.
+0:21
+We will be touching a little on the accessibility of PowerPoint slides, but we won't be covering accessibility of communication platforms themselves i.e. Teams, Zoom, et cetera.
+0:35
+That's a topic deserving its own webinar. So apologies if that's what you came here for.
+0:41
+But if we get a lot of positive feedback after today's session, maybe we can have an additional webinar in the future to explore that topic. 
+0:50
+Also, I realized that this is a topic that impacts all people, but today we are only going to focus on people with visual disabilities such as complete blindness, low vision, et cetera.
+1:03
+We could spend a full day talking about how digital presentation impacts everybody, but today we only have an hour so we do have to narrow the scope of the conversation just a bit.
+1:19
+Moving to slide two, a quick bit of information about me. I graduated from Georgia Tech with a bachelor's degree in Computational Media, which blends computer science with digital media and human interaction.
+1:34
+My background is in front-end development. And about six years ago, while working as a developer, I was first introduced to the realm of accessibility. 
+1:44
+Sadly like many of us, it was due to a lawsuit, but I quickly became an advocate and tried to push for accessibility across all things my team built.
+1:54
+In 2018, I received my Web Accessibility Specialist credential through IAAP.
+2:00
+And in 2020, I moved to TPGi as an accessibility engineer so I could work on accessibility full-time.
+2:12
+Moving on to slide three, here's just a quick look our agenda for the next hour or so.
+2:19
+First, a brief intro into why inclusivity in communication is important for people with visual disabilities and a deeper dive into some of the barriers that people may encounter.
+2:31
+Next, we'll walk through a few examples, good and bad, for describing visual information.
+2:38
+Then we'll talk a little bit about some techniques for making your PowerPoint deck more accessible.
+2:44
+After that, we'll talk a bit more about why this is so relevant in today's world.
+2:50
+And lastly, we'll hopefully leave a good amount of time for any questions you may have.
+2:56
+And if we run out of time, we'll be sure to follow up on any unanswered questions after today's session is over.
+3:07
+All right, moving on to slide four, the way we present information can be a major barrier to those with visual disabilities, such as low vision or complete blindness.
+3:19
+People who are blind will not be able to see the slide information. So if you're presenting with the assumption that people can see your screen, some of the material is guaranteed to be missed.
+3:30
+People with low vision may have trouble perceiving all of the slide content because of the way presentation platforms like Zoom
+3:37 and Teams shrink the size of the screen share if attendees are not viewing them in full screen mode.
+3:44
+Accounting for these barriers can be beneficial to those without disabilities as well.
+3:49
+For example, people who are multitasking during the call, not that any of us ever do that may understand information being communicated much better when we describe the content more thoroughly.
+4:03
+In addition, people with an auditory learning style will take away more meaningful information from your presentation.
+4:15
+Moving to slide five, what are some of those barriers that we alluded to? Well, in general, they can be summarized into a few categories. 
+4:24
+For people with no vision, barriers include visual information that is not spoken by the presenter, unnecessary information that is spoken by the presenter, audience reactions, and complex visual information that's not accurately or completely spoken by the presenter.
+4:46
+For people with low vision, common barriers and include things like illegible fonts, small print, poor contrast, or too much visual clutter.
+4:57
+Now, let's dive into each of these a little deeper.
+5:03
+Moving to slide six, any unspoken information that is included in your slides' content is likely to be missed. 
+5:12
+This can include anything from slide text to important graphics. 
+5:17
+Now, this doesn't mean you need to read every word on the slide verbatim.
+5:23
+Any public speaking teacher will tell you that's not a great way to present. 
+5:26
+What you should strive for is verbally communicating all of the same ideas that are on the slide. 
+5:34
+One example that we often don't consider is when slide transitions are used to convey meaning. Here's an example of a Who Wants To Be A Millionaire style question with four possible answers on screen.
+5:50
+Which Disney character famously leaves a glass slipper behind at a royal ball:
+5:56
+A, Pocahontas. B, Aurora. C, Cinderella. or D, Elsa.
+6:03
+Now, let's say we use a slide transition to remove three of the four answers, so that only the correct one is left on screen.
+6:13
+If I as the presenter do not verbally announce the right answer, I'm relying on an assumption that everyone in attendance can infer the answer based on a visual cue.
+6:25
+People who can't see my screen at the moment won't know the correct answer. 
+6:29
+Moments like this can be very frustrating. Not only will people not have access to information, but it can also leave them feeling very left out.
+6:40
+It's also worth noting that using too many transitions, such as each bullet flying onto the screen individually can make it more difficult for screen reader users to go back and read through the PowerPoint later.
+6:53
+So be sure to use them sparingly when possible. The answer by the way is C, Cinderella.
+7:01
+Another thing that can cause a barrier for people who are completely blind is when you include videos with no accompanying audio or animations that are conveying information visually. 
+7:12
+Often in these scenarios, I'll see the presenter hit play, and then there'll just be silence until it's over.
+7:19
+Be sure to describe whatever is being shown in the video, so everyone can follow along with what's happening.
+7:31
+Moving to slide seven, for anyone who's familiar with the idea of alt text and decorative images in web accessibility, this next section should sound familiar.
+7:43
+We often add extra visual decoration in order to make our slides more appealing to look at.
+7:49
+In presentation, these usually take the form of extra graphics or decorative shapes.
+7:55
+And just like on the web, we don't want to announce unnecessary content.
+8:00
+Doing so would be irrelevant to the idea we're trying to convey and can distract from the point you're trying to make.
+8:08
+The same can be said about overly explaining literal details about how the slide looks.
+8:15
+I don't need to say in the corner of this slide is our company logo showing the letters TPGi where the letter I is shaped to look like a person entering a doorway. The doorway is colored orange and yellow.
+8:28
+Again, those details, though present are not relevant to the idea that I'm trying to get across.
+8:36
+So how do you decide if something is decorative or not? In this context, I would consider something decorative if it's visual information that when removed from the slide would not change the overall meaning of the information being presented. 
+8:53
+For example, on the current slide, if I were to remove the eyeball icon and blue stripe from the left side of the screen, the information I'm trying to convey would not change. 
+9:04
+I would consider these elements decorative and were I not trying to illustrate an example of decorative content, I would typically not mention them at all.
+9:15
+Whenever you're presenting, ask yourself the question, what is the idea I'm trying to convey?
+9:22
+If the elements in question do not contribute to that idea, then it's probably okay to omit them when talking.
+9:30
+While we're on the topic of decorative content, I will also mention that some screen readers have worse compatibility than others when it comes to ignoring decorative content in PowerPoint.
+9:42
+In fact, I recently had to open a bug with the JAWS screen reader because the version I have was announcing all of the shapes that were marked as decorative in PowerPoint, which was terrible. 
+9:52
+In general, it's a good idea to minimize the amount of decorative stuff on the slide anyway. But because of bugs like this, there can also be adverse effects on screen reader users. 
+10:04
+If someone is reading through the slides after the fact, then they may have to trudge through all the extra garbage being announced as decorative instead of ignored.
+10:18
+Moving to slide eight, occasionally on smaller calls where everyone isn't muted by default and can chime in freely, people may react to something that they saw on screen.
+10:30
+It may be laughter or just a comment about something visual.
+10:37
+These reactions often go unexplained, which can leave some people wondering what just happened.
+10:42
+I saw this happen once with someone on the About Me slide of their presentation.
+10:48
+After about a second of the slide showing, a few people started going, "Aw," and no added comments were made before the presenter moved on. 
+10:58
+You can imagine how confusing that would have been for anyone who couldn't see the cute image of them with their new puppies on screen.
+11:06
+So as the presenter, it's important that we pay attention to our audience. Because sometimes things being said come from other audience members, not from you. 
+11:16
+Another great example of this is during Q&A, and please everyone call me out on this if I do it at the end of the presentation.
+11:24
+Too many times, I will see people answer questions from a chat window or that were otherwise inaudible without actually repeating the question first. 
+11:34
+Odds are, you don't have any Jeopardy champions in the audience, so they probably need to hear both the question and the answer.
+11:47
+Moving on to slide nine, one of the more challenging scenarios is when your slide has visual information that is highly complex. 
+11:55
+For example, what if my slide has a data table? Or things like charts and graphs? When is it too much detail versus not enough detail?
+12:07
+Especially in a corporate environment, I used to run into this situation all the time. I used to refer to really bad cases as "eye charts" and apologize to attendees when I moved to those slides because even as a sighted person, you wouldn't be able to understand what was going on. And in some cases it would even just hurt to look at.
+12:28
+We often get into bad habits of trying to cram as much as we possibly can into a single slide.
+12:36
+But in the end, instead of conveying more information, we just end up making it harder for our audience to understand and remember because so much is being given to them once.
+12:49
+As a general rule, I like to follow the one idea per slide approach, so we don't run into these information overload scenarios.
+12:58
+That's where each slide conveys a single idea that can be summarized in the slide title. The slide content enforces that idea. 
+13:07
+And if you find that you need to break up the slide into multiple subsections with implicit headings in order to do so, then you're probably dealing with multiple ideas that should be split into separate slides.
+13:23
+Let's look at an example through the lens of someone who can't see.
+13:28
+I am going to pause my screen share for a moment. And I'm going to try to describe the next slides content in a few different ways.
+13:40
+As I do, I want you to think about whether it answers the question, "what is everyone's favorite food?"
+13:54
+Example one, a pie chart with four slices colored blue,
+13:59
+green, red, and gray showing people's favorite foods.
+14:05
+Example two, we surveyed a bunch of people and as you can see, there's a big gap between pizza and burgers.
+14:13
+Okay, now I'm gonna start sharing again, starting at slide 10.
+14:19
+Example one was unhelpful because it includes non-important details such as the chart colors, which don't reinforce the point being made.
+14:30
+It states the topic of the chart without giving any details on the data. You probably weren't able to answer my question about the favorite food.
+14:38
+Any insights being pulled from the data will not be apparent unless you can visually examine that chart in real time. 
+14:46
+Example two was unhelpful because the purpose of the chart wasn't very clear. It makes a statement that can only be enforced by looking at the chart.
+14:58
+The information given doesn't tie back to the original question of which food was everyone's favorite.
+15:05
+A better way to describe this could be a pie chart measuring people's favorite foods.
+15:12
+Pizza is favored the most by 40% of people surveyed. Burgers are next at 25%. Pasta is third at 10%. All others make up the remaining 25%. 
+15:24
+This is more useful because it gives the purpose of the chart upfront. It includes all of the detail that's conveyed visually.
+15:35
+And the order in which the detail is given is in a descending order. This makes it easier to conceptualize than if the order given was random. 
+15:45
+Now, I'm not saying that this is the only way that I could explain this chart. One important thing to remember is that context matters.
+15:54
+So more or less detailed than what I just said could be necessary. Remember, the question I asked was "what is everyone's favorite food?"
+16:03
+If that really was the only important piece of information that I needed people to take away, then I could have left out some of the data points other than pizza. But I would want to make sure that those details are available in the slides in an accessible manner for anyone who wants to go back later and look at them.
+16:23
+By the way, I didn't actually do a food survey, these numbers were made up for today. So don't be offended if you're a pasta lover, I am too.
+16:35
+Moving on to slide 11, let's talk more about some of the common issues for people who can see the screen share to some extent. How can we make sure that the content is easy for them to read? 
+16:50
+Well, first don't use fonts that have irregular or extremely thin weights. And just like on the web San Serif Fonts are generally going to be easier to read.
+17:01
+I feel like at this point, that's a pretty well-known usability best practice for digital content anyway. System fonts like Ariel are going to be your best friend.
+17:14
+Next is font size. It's hard to say how small is too small when it comes to font size since there are so many variables once the content hits a screen share.
+17:26
+Without a more thorough study, I can't really say for sure where that line is, but I would argue that if you're using the sizing in PowerPoint, anything under the 18 to 24 range may start to get difficult to read. 
+17:40
+Third is color. WCAG gives us a pretty reliable way of measuring color contrast. It uses a calculation which takes in the foreground and background colors of the content and gives a ratio of the two.
+17:59
+We can compare that ratio to a predefined threshold to gauge whether or not contrast is sufficient for people with low vision, or who have difficulty perceiving color, to read the text.
+18:12
+You can find web based tools to help calculate these ratios, or TPGi offers a color contrast analyzer that you can download.
+18:21
+Lastly, if you take a look at the content being shared, and your first impression is, "wow, that's busy," or "I don't know what to look at first," then you've probably got a clutter problem.
+18:37
+If your eye doesn't know how to follow the flow of information on screen, then people with low vision will have that problem tenfold.
+18:47
+Just like we mentioned in the previous slide, information overload can make it difficult to follow your content.
+18:55
+Remember that in the end, simpler is better.
+19:03
+Moving to slide 12, until now, we've only talked about what to do once you've actually gotten an audience in front of you and have started presenting. But let's take a few minutes to talk about what comes before that.
+19:19
+Accessible communications starts well before you join the Zoom, Teams, or Skype call.
+19:26
+It starts when you're preparing your content. Before the day of your presentation, be sure that you make your slides accessible and available.
+19:37
+Step one of doing so is testing your slides to make sure they're accessible.
+19:42
+One of the best features of PowerPoint is that it comes with a built-in accessibility checker. This checks for text alternatives, reading order, and more. We'll dig a bit deeper into that in a moment.
+19:57
+Step two is simply to make your slides available ahead of time. This gives people an opportunity to review the content beforehand, follow along during your presentation, or go back to them after the call has ended.
+20:16
+Moving to slide 13, I wanna take a moment to talk a little more about the "one idea per slide" approach I mentioned earlier, and why that can be so important.
+20:26
+It has to do with the way the content on the slide is structured. Or I should say the lack of structure in PowerPoint slides.
+20:35
+One large barrier for screen reader users is the lack of inherent programmatic structure in PowerPoint.
+20:44
+Unlike web pages, where we have things landmark regions and heading levels to convey the structure of content,
+20:52
+PowerPoint slides lack any kind of content hierarchy. There's the main slide title, which is announced by some screen readers as a heading level one.
+21:03
+But after that, all of the content is announced without any hierarchy. So doing things like breaking a slide into subsections, either visually or with, you know, bolded text elements implicitly heading each section, is not easily understood by screen reader users.
+21:20
+Because they have to infer the structure based off of the reading order of the content alone.
+21:27
+So if anyone listening is from Microsoft, please do us all a favor: add semantic heading styles to PowerPoint like we have in Word.
+21:39
+Until then, I'll keep pushing the one idea approach. Instead of having one slide with four subsections, just have four slides.
+21:48
+You're covering the same amount of information. So the time it takes to present should not significantly change. But it will make it easier for people who rely on assistive technologies to read and understand.
+22:05
+Moving to slide 14, we talked earlier about verbalizing alternatives
+22:11 for things like charts and graphics. But we also want to make sure that the same information is available if someone is reading back through the slides later on.
+22:23
+With that, there are two ways to provide a text alternative. One is using the built-in alt text pane, which you can get to by navigating to the Review ribbon in PowerPoint, then expanding the Check Accessibility dropdown, and selecting Alt Text.
+22:42
+Alternatively, you can get to this by right clicking on an image and selecting Edit Alt Text.
+22:49
+From here, you can enter a text alternative in the Alt Text pane or mark it as decorative. Again, the Mark As Decorative option seems to have inconsistent support at the moment.
+23:02
+Another thing I've noticed is that if the text alternative is too long, some screen readers may stop announcing it part way through. One way to work around this is with the second approach: off-screen text.
+23:19
+If you place text outside of the visible area of a slide, it's still in the reading order for screen reader users. We can take advantage of this for when longer text alternatives are required.
+23:33
+It's also useful for ensuring all of your slides have a title, even if you don't want the title to be visible when presenting.
+23:41
+For those of you who are able to see the presentation, I have an example of one of our previous slides where you can see I used off-screen text for the slide title and some alternatives.
+23:55
+Some built-in features of PowerPoint, such as charts and diagrams, try to help screen readers announce information to make it easier to understand the visual.
+24:07
+Sometimes it's okay and sometimes it can backfire and not make much sense.
+24:12
+It's a good idea to test this with a screen reader if you're inserting complex objects into your slide.
+24:19
+If you find that it doesn't make sense how a screen reader announces the object, one workaround is to copy the object and paste it back in as an image.
+24:31
+Then you can use one of the methods we talked about to provide a more useful text alternative.
+24:42
+Moving to slide 15, for anyone who ever plans to include images in their presentation, i.e. everyone, please go make this change to your settings.
+24:55
+This applies to the whole Microsoft Office suite. By default, Microsoft configures PowerPoint to try to automatically generate alt text for you.
+25:05
+I have never actually seen this feature provide useful text alternatives. Maybe it has for some others, but it hasn't for me.
+25:15
+So I highly recommend disabling it. That way you don't accidentally miss providing alt text somewhere because it had auto-generated text.
+25:25
+To do so, you can go to File, Options, Ease of Access, and uncheck the checkbox in the Automatic Alt Text section.
+25:42
+Moving to slide 16, next to text alternatives, the reading order is probably the next most important if not the most important aspect of accessible PowerPoint slides.
+25:56
+By default, more recently added objects get added to the end of the reading order.
+26:03
+If content was added out of order from how it's supposed to be read, then screen reader users may have a very difficult time understanding it.
+26:12
+Remember before I mentioned screen reader users, because of the lack of structure in a PowerPoint slide, have to infer that structure based on the reading order.
+26:24
+So you can see if the reading order doesn't make sense, then the structure of your content won't make sense either.
+26:35
+Moving to slide 17, you can view and correct the reading order of your slides content using the Reading Order pane, which you can get to by navigating to the Review ribbon, then expanding the Check Accessibility dropdown and selecting Reading Order Pane.
+26:53
+Here's a quick example of why an incorrect reading order can be so bad.
+26:59
+Spoilers if anyone hasn't seen Disney's "Beauty and the Beast," but a brief synopsis of the story goes:
+27:06
+once upon a time Belle's father got lost. He was captured by the Beast. Belle went to rescue him. Belle and the Beast fell in love. Gaston went to kill the Beast. He fell off the castle and died. They lived happily ever after.
+27:26
+However, the order in which this content would be read by a screen reader tells a much different story.
+27:34
+Once upon a time Belle and the Beast fell in love. Gaston went to kill the Beast. He was captured by the Beast. Bell's father got lost. Bell went to rescue him. He fell off the castle and died. They lived happily ever after.
+27:51
+I'll pause a second because I'm sure everyone's rolling in their chairs laughing at my extremely funny reading order joke.
+27:57
+But as you can tell, reading order matters, and can drastically change the way in which people understand your content.
+28:10
+Moving to slide 18, digital communication in today's world.
+28:15
+I've probably done everyone a disservice up until now if I'm being honest.
+28:21
+For the most part, I've been putting things in context of "using PowerPoint presentation for calls similar to this one."
+28:30
+But what's important to remember, especially after the last year and a half that we've all had, is that our daily lives have shifted towards digital communication more than ever.
+28:41
+Be it for teleworking, online education, or even social media, we rely on sending information over a screen.
+28:51
+And regardless of if you're showing a PowerPoint deck, a PDF, sharing a meme, or teaching preschoolers how to hold a pencil properly, the way in which you communicate has a huge impact on the person on the other side of that screen.
+29:13
+Moving on to our next to last slide, we're almost at the end of today's presentation.
+29:19
+But before we wrap up, here's a quick summary of the do's and don'ts that we've learned.
+29:25
+Make sure that you verbally describe any relevant visual information.
+29:31
+Don't feel the need to describe decorative content.
+29:35
+Pay attention to how your audience chimes in.
+29:40
+Don't fall victim information overload, and make overly complex slides that rely on a visual structure.
+29:48
+Make sure that content you're sharing is as legible as possible.
+29:54
+And make sure your content is accessible, and send it out prior to the call.
+30:03
+And with that, do we have any questions?
+30:11
+So I'm going to go through starting with the Q&A panel here, it looks like we do have a couple of things coming in.
+30:20
+So Stephanie Nielsen asks, "Screen readers read the decorative image?" So it depends on how the image is defined in your content.
+30:33
+So for example, in PowerPoint, by default, it will read a shape that you insert into your PowerPoint slide.
+30:42
+There is an option, like I mentioned earlier, in the Alt Text pane where you can mark it as decorative. But it seems like there's inconsistent support right now if you use that option.
+30:59
+Another question from Stephanie "How does one learn how a screen reader works, so they can think about how to develop content in a more accessible way?" That's a really good question. [Doug chuckles nervously]
+31:16
+There are materials out there as far as how to use a screen reader.
+31:24
+Offhand I don't remember if TPGi has training modules specific to how to use a screen reader.
+31:32
+We can—we can look up after today's call is over to see if we do have any good resources for how to do so.
+31:44
+In general, I learn best from kind of hands-on doing. So I would recommend for people like that to go ahead and just install a screen reader on your computer.
+31:59
+NVDA is a free screen reader for Windows. Apple machines come built-in with the VoiceOver screen reader. Each one has its own nuances, but they all tend to follow a pretty similar approach in terms of how they navigate through content.
+32:19
+They have what's called a virtual cursor, which allows you to go through content more linearly and read out everything that's exposed to the screen reader.
+32:29
+And then they also have built-in shortcuts to quickly navigate to certain types of content like headings or lists.
+32:40
+Okay, we have a question here from an anonymous attendee, "Assume your audience is people with cognitive disabilities and your image is a non-decorative image with 400 characters of text. Both the image and the text is important. Assume this is a photo of the poet, Walt Whitman, and the on-image text is a poem of his. This special/narrow audience has a cognitive load/reading capability/level of two or three simple sentences. The image includes up to 10 sentences."
+33:20
+I can not find a solution to this dilemma/conflict in W3C or elsewhere, what do you recommend?"
+33:29
+That's definitely a challenging one. Again, today we were mainly focusing more on visual disabilities. We were potentially going to have some follow-up sessions about other types of disabilities as well because again, presenting impacts everybody.
+33:52
+Honestly, for a specific example this complicated, I'd probably have to think it through for a little bit before giving a useful answer.
+34:02
+So apologies, but I'll try and think through that some more and when we send out, you know, follow-up information on additional questions, I'll try to include some notes on that as well.
+34:19
+Another question from an anonymous attendee, "Irritations to screen reader users also include playing of loud and intrusive music prior to the meeting and excessive use of the chat during presentations. I'm sure there are more."
+34:35
+Yes, it's an excellent point and kind of brings up another aspect, which is: screen reader users are relying a lot on auditory information, right?
+34:52
+So any time you have anything loud or any time you have any overlapping audio, it can make it much more difficult for people who rely exclusively on audio mediums to understand the information.
+35:10
+That doesn't just apply to, like, music prior to the meeting. It can also apply if you have any videos that include audio included in your presentation.
+35:20
+But absolutely a very valuable comment there. Thank you for including that.
+35:31
+Okay, we have a question from Kim Alexander, "Will this information be shared later after this meeting?"
+35:39
+Mike, keep me honest on this one, but we will be sharing the recording of today's meeting, and the presentation deck was shared in a couple of reminder emails prior to this event.
+35:55
+[Mike] Yeah, so the PowerPoint on the slide deck was shared part of the event.
+36:01
+And a few days after the webinar recording has been finalized, we'll share the recording, the slide deck again and additional resources.
+36:13
+Someone else requested some of the shared information in the chat. So we'll share all of that information with everyone, again, a few days after the webinar.
+36:24
+[Doug] Awesome, thanks Mike. We have another question here from Monica Olson.
+36:32
+"Can you explain off-screen text more? Where is that text being created and saved in the slide?"
+36:39
+Great question, and yeah, let me clarify on that a little bit. So off-screen text is created the same way you would create any text on your slide.
+36:49
+So you can do it by just inserting a normal text box in PowerPoint, typing out all the information.
+36:57
+The only trick to it is you're just adjusting the position of the text box, either before or after you've created it, so that it's outside of the visible bounding box of your slide content.
+37:14
+We had an anonymous mention in here that some of the questions are in chat. So again, I'm going right now through the Q&A panel.
+37:24
+So if you can, please put your questions in there. If we get through all of the questions in the Q&A panel, I'll try and scrub through the chat and pull out any additional questions we missed.
+37:39
+But yes, thank you for that reminder.
+37:42
+"What screen reader do you recommend we can use to test this content?" So what I refer to as the big three screen readers right now are JAWS, NVDA, and VoiceOver.
+37:58
+JAWS and NVDA are both on a Windows platform.
+38:02
+VoiceOver is available on Apple platforms.
+38:09
+NVDA is free to download. JAWS, you can download a trial for free, but does have a cost associated with it for a full license.
+38:22
+And then VoiceOver is loaded by default onto any—any Mac operating system.
+38:31
+So those are the three that I typically test with. I'm not saying that you necessarily have to test with all three, you know, whenever you're creating content. But those are the three that I use most often.
+38:50
+We have another bit in here from an anonymous attendee. "I just received an email from an accessibility expert stating basically after a long and treacherous history, the long description, longdesc attribute, does not exist anymore. It's not properly supported by assistive technologies."
+39:12
+He adds, "The practice that you should use today is to provide the description as texts on the same page. You can use a details element to hide it by default, like so, and then gives a code example."
+39:26
+So I will mention that this is not really relevant to the topic of today's call. This goes a bit more into the realm of web accessibility, which is its own topic and its own challenge.
+39:49
+So I will follow up on the details of this question a little bit later, but I don't want to spend too much time during the actual webinar hour because it's not necessarily what people came here for.
+40:07
+Had a question here from Bonnie. "What is the best size font to use on a PowerPoint? Is there such a thing as too large?"
+40:20
+Good question, and in my opinion, you're going—there's some subjectivity to this, so it's too hard to really like give a finite answer.
+40:34
+Like I mentioned earlier, I think anything between the 18 to 24 range is probably what you want to aim for, for like, your bulk of the slide content.
+40:48
+I'm sure for some people there is such a thing as too large, but that's probably a little more subjective and it depends on the context of your slide.
+40:59
+For example, if the only thing on the slide is just a slide title, then you could probably afford for that to be a little larger than typical.
+41:12
+I don't know that—I can't think of any use case offhand where that would cause a problem.
+41:24
+We have a question here from Leann Winberry. "Do you have any recommendations for screen readers for Chromebooks?"
+41:33
+That's a good question, I believe Chromebook has a—a screen reader specifically for it called ChromeVox, V-O-X.
+41:47
+I'm not sure offhand what compatibility for the big three I mentioned earlier would be for a Chromebook. But you could try investigating ChromeVox to see if that that would work well with your presentations.
+42:05
+A question here from Natasha. "Do you know if it's possible to make a Google slides document accessible as a PowerPoint, and do you have tutorials?"
+42:14
+I don't offhand. For the purposes of today, I focused mainly on Microsoft PowerPoint as the medium.
+42:26
+Obviously, there are dozens and dozens of other presentation platforms out there.
+42:33
+But I don't have a lot of insight at this time into how good or bad the accessibility of those presentation platforms are.
+42:49
+A good uh—a good mantra to follow would be test to see. [Doug chuckles]
+42:55
+Obviously, I don't have the answer right now, but you can always try and run through it with a screen reader to see how well it's able to access the content.
+43:11
+We have another anonymous question here. "JAWS has a—" Okay, it looks like this may be in response to a previous question. "JAWS has a training online and used to offer certificates. Deque has a free list of screen reader shortcuts. Also contact your local vocational rehab center if you're in the US.
+43:33
+Many localities have trainers who will happily offer free training." And then they provide a link to the Freedom Scientific website there for some webinars as well.
+43:45
+Yeah, there are a lot of good free resources out there. I'm sure there are other webinars as well that go through kind of an introductory "how to" on how to use screen readers.
+43:59
+There's also a lot of good like cheat sheets that I've seen out there for, you know, quickly referencing things like keyboard shortcuts and everything.
+44:17
+Okay, we have another here from Rajesh. "Hi, I have a question. Today when I was reading a slide, I found a strange issue. What was happening is when I read the PowerPoint in editing mode, everything was read properly. But as soon as started the slideshow, some content was read in a different accent of the English language. How to solve this?"
+44:41
+That's an interesting one. I personally have not dealt with localization where, you know, the slide content is set using a machine that's maybe defaulted to a different language.
+45:00
+Some things I can think of off the bat, there should be a way in PowerPoint—I'd have to look up exactly where this is—to set the language of the content so that it is announced properly. But I can find more information on where to find that.
+45:22
+Yeah, that's an interesting question because, you know, what if the presentation is created on someone who uses multiple languages?
+45:36
+Maybe their PowerPoint is set to a certain language, but they authored it in another and then you're trying to read it. So let me do some more digging on that, Rajesh, and I'll try and get that information out to you.
+45:51
+It also touches on a really good point in that there are multiple modes that PowerPoint has.
+45:58
+It has the like default editing mode, and then it also has presentation mode.
+46:04
+Some initial feedback that I've gotten from the couple of screen reader users that I talked to in preparation for this webinar commented that most of the time they are—when they're just reading a presentation, they will be doing so in presentation mode, not in editing mode.
+46:30
+So if you are testing how content is read, I would recommend doing it in that mode.
+46:36
+So really good to bring that up, Rajesh, thank you.
+46:43
+We have a question for Bonnie. "So his 'slide deck' the new term for PowerPoints. I like it."
+46:49
+[Doug chuckles] That's probably just um partially me trying to be more abstract in terms of how I'm referencing it.
+47:02
+Obviously, PowerPoint is a branded term referring to Microsoft's product.
+47:11
+I like using "slide deck" or "presentation deck" as a more generic term because it's less specific to a particular product.
+47:27
+Okay, we have another comment here from an anonymous attendee.
+47:33
+"Yes, I will appreciate your follow-up notes, suggestions, solution. I'm keenly interested in TPGi accessibility tool. The audience I serve is practically abandoned/ignored by society and my mission is to communicate with them a difficult task. You're doing a great humanitarian work, I appreciate it, bless you."
+47:53
+Thank you very much, I do appreciate that comment and thank you for what—and thank—everyone in attendance here really for what you're doing by attending and, you know, trying to be more inclusive and reach a broader audience in how you communicate. So thank you, everyone.
+48:13
+We have another question here from anonymous, "If screen reader does not read alt texts during slide sharing mode in Zoom, can presenter just caption the images so all can see it, if image is simple but important to convey."
+48:30
+So you bring up a good point here that I really want to emphasize. When you're sharing your screen, all the—the communication platform is doing is sharing essentially a screenshot of what your computer screen looks like in that moment.
+48:50
+It's not actually transmitting any of the content.
+48:54
+So if a screen reader user is completely blind, even if an image is visually captioned, they're still not going to have access to that information.
+49:04
+So you do want to make sure that you are verbally describing any of the visuals on screen that are important to what you're trying to convey.
+49:15
+"Are notes accessible to screen reader users?"
+49:19
+Yes, sorry, that was a question from Natosha. Yes, so screen readers are able to navigate to the presentation notes section if you're using Microsoft PowerPoint.
+49:34
+Some feedback I got is that, if a screen reader user is looking to get any additional details, they might look there to see if the presenter has included details outside of what's in the actual slide itself.
+49:53
+[Mike] Hey, Doug, I know we're kind of coming up on the end of time here, so I just wanted to be conscious of that.
+49:59
+But I wanted to mention something and maybe you can talk a little bit about this that I saw in the chat.
+50:04
+And everyone has been pretty aware that there's a lot of good resources being shared in chat.
+50:12
+And so one of the ideas that was shared early on while we were waiting for the live captioner to come on was maybe we should add a closed caption or maybe a screen of, in quotes, "music is playing" to let people that aren't able to hear that the presentation is live, there isn't an issue going on.
+50:34
+But we were in the midst of actually connecting the captioner.
+50:37
+So I wasn't sure if you could talk to that a little bit 'cause I thought it was a pretty good tip.
+50:42
+[Doug] Yeah, that's an interesting point. How do you inform everybody if you're still kind of in that waiting position?
+50:51
+I know there was some confusion right before we started the presentation proper.
+51:00
+Because we were waiting on some things to get finished up and prep for the webinar. Apologies for that.
+51:08
+Yeah, I have to think on that too. That's interesting.
+51:13
+How do you kind of have that, you know, "starting soon" message communicated to everyone.
+51:26
+[Mike] Mhmm
+[Doug] And it's definitely an interesting concept.
+51:29
+[Mike] We added the note that like we were getting started and prepared. But, you know, once people start chatting, it just scrolls up.
+51:34
+So [Mike chuckles] unless you're constantly scrolling to the top, you're not gonna see that note. Zoom almost needs like a pin notification or something like that, you know what I mean?
+51:43
+[Doug] Yeah, well, I kinda liked the idea of a "starting soon" as your slide being the first thing that you're presenting before you even get to your title slide. That's an interesting idea.
+51:56
+[Mike] Yeah.
+[Doug] I may have to do that from now on, I like it.
+52:02
+[Mike] Awesome, well, everyone, I'll let you close out, but again, we're gonna share all the resources after the webinar and appreciate everyone for joining us. I'll let you take us away or take us out.
+52:16
+[Doug] Yeah, just reiterate what Mike just said, you know thank you, everyone, so much for joining.
+52:22
+I appreciate everyone's interest and commitment. I know this is a really sought after topic right now.
+52:31
+So please give any feedback if there's any topics related to presenting that we didn't cover that you'd like to hear more about, and maybe we can follow up with some additional content in the future.
+52:49
+But thanks, everyone, for joining.
+52:51
+[Mike] Awesome, thanks a lot, everyone. Have a great day. Thanks, Doug. 
+52:57 
+[Doug] Thanks, Mike.
